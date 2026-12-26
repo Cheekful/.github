@@ -1,2 +1,3 @@
-# .github
-Front page of the Cheekful organization
+# Cheekful
+
+The front page of the organization lives in `profile/README.md`.
